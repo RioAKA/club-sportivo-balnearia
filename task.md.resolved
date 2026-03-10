@@ -1,0 +1,74 @@
+# Club Sportivo Balnearia - Task Checklist
+
+## Planning
+- [x] Read specs.md and agent.md
+- [x] Analyze reference images (color palette, aesthetic)
+- [x] Create implementation plan
+- [x] Get user approval on plan
+
+## Project Setup
+- [x] Initialize Next.js project with TypeScript
+- [x] Install dependencies (Supabase, Tailwind, etc.)
+- [x] Configure Supabase project (schema, auth, storage)
+- [x] Set up environment variables
+
+## Database & Auth (Supabase)
+- [x] Create Supabase tables: users, news, comments, sports
+- [x] Configure Auth providers: Email, Google, Meta (Facebook)
+- [x] Set up Row Level Security (RLS) policies
+- [x] Create admin role system (by email authorization)
+- [x] Set up Supabase Storage bucket for images/videos
+
+## Core Layout & Design System
+- [x] Create global CSS with color tokens from reference images
+- [x] Build Header/Navbar (logo, navigation, auth buttons)
+- [x] Build Footer
+- [x] Responsive mobile menu
+
+## Pages
+- [x] Homepage (latest news grid, hero section)
+- [x] Fútbol page (with submenus: Primera y Reserva, Femenino, Inferiores)
+- [x] Básquet page
+- [x] Vóley page
+- [x] Patín page
+- [x] Pádel page
+- [x] News article detail page (with comments)
+- [x] Login/Register page
+- [x] Admin panel (CMS - upload news, images, videos)
+
+## Authentication
+- [x] Login page (email, Google, Meta)
+- [x] Register page
+- [x] Auth context/hooks
+- [x] Protected routes for admin
+
+## News & Comments System
+- [x] News listing component
+- [x] News card component
+- [x] News article detail with full content
+- [x] Comments section (registered users only)
+- [x] Comment posting form
+
+## Admin CMS Panel
+- [x] Admin dashboard (manage news)
+- [x] Create/Edit news form (title, content, image/video, sport category)
+- [x] Image/video upload to Supabase Storage
+- [x] Published/draft status management
+
+## Verification
+- [X] Test auth flow (register, login, logout)
+- [X] Test Google OAuth
+- [X] Test Facebook OAuth
+- [X] Test comment posting (registered vs anonymous)
+- [X] Test admin panel (news creation, image upload)
+- [X] Test responsive design on mobile
+- [X] Test sport submenus (Fútbol)
+
+## Bug Fixes & Design Update (V2)
+- [x] DB Migration: Add `categoria` and `subcategoria` to news table
+- [x] Update Admin Form to write `categoria` and `subcategoria` correctly
+- [x] Update filtering logic in [src/lib/queries.ts](file:///e:/club-sportivo-balnearia/web/src/lib/queries.ts) to strictly filter by `categoria`
+- [x] Update specific sports pages to use new `categoria` logic
+- [x] Update CSS with new red/black/white palette
+- [x] Copy and implement Club Logos in navigation/headers
+- [x] Test that "Inferiores" news don't appear in other sports

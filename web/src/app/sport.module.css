@@ -1,0 +1,112 @@
+/* ==================
+   SPORT PAGE
+   ================== */
+
+.hero {
+    position: relative;
+    background: #0A0A0A;
+    color: #FFFFFF;
+    padding: 4.5rem 0 3.5rem;
+    overflow: hidden;
+    border-bottom: 2px solid #D91C2A;
+}
+
+/* Gradiente sutil lateral rojo */
+.hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 90% 50%, rgba(217, 28, 42, 0.08) 0%, transparent 60%);
+    pointer-events: none;
+}
+
+.heroContent {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.heroLogo {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #D91C2A;
+    box-shadow: 0 0 0 6px rgba(217, 28, 42, 0.15), 0 8px 32px rgba(0, 0, 0, 0.6);
+    flex-shrink: 0;
+}
+
+.heroText {
+    flex: 1;
+    min-width: 200px;
+}
+
+/* Emoji icon — usado en /futbol general en lugar de logo imagen */
+.heroIcon {
+    font-size: 5rem;
+    line-height: 1;
+    flex-shrink: 0;
+    filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.5));
+}
+
+
+
+.heroTitle {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: #FFFFFF;
+    line-height: 1;
+    margin-bottom: 0.6rem;
+}
+
+.heroAccent {
+    color: #D91C2A;
+}
+
+.heroDesc {
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.6);
+    line-height: 1.6;
+    max-width: 500px;
+}
+
+/* Tabs area */
+.tabsSection {
+    background: #0A0A0A;
+    border-bottom: 1px solid #2E2E2E;
+    padding: 0.85rem 0;
+    position: sticky;
+    top: 70px;
+    z-index: 10;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+}
+
+/* News section */
+.newsSection {
+    background: #0A0A0A;
+}
+
+.emptyState {
+    text-align: center;
+    padding: 5rem 2rem;
+    background: #1C1C1C;
+    border-radius: 12px;
+    border: 1px dashed #2E2E2E;
+    color: #707070;
+}
+
+.emptyState h3 {
+    color: #FFFFFF;
+    margin-bottom: 0.5rem;
+}
+
+.emptyIcon {
+    font-size: 4rem;
+    margin-bottom: 1.25rem;
+}

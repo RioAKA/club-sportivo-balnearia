@@ -1,0 +1,195 @@
+/* ===========================
+   AUTH PAGES — Dark Mode
+   =========================== */
+
+.authPage {
+    min-height: calc(100vh - 70px);
+    background: #0A0A0A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 1.25rem;
+}
+
+.authCard {
+    background: #141414;
+    border: 1px solid #2E2E2E;
+    border-radius: 14px;
+    padding: 2.5rem;
+    width: 100%;
+    max-width: 440px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+}
+
+/* LOGO */
+.authLogoWrap {
+    margin-bottom: 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.authLogo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.authLogoIcon {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid #D91C2A;
+    flex-shrink: 0;
+    box-shadow: 0 0 0 4px rgba(217, 28, 42, 0.15);
+}
+
+.authLogoTitle {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 900;
+    font-size: 1.25rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #FFFFFF;
+}
+
+/* HEADINGS */
+.authTitle {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 2rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #FFFFFF;
+    text-align: center;
+    margin-bottom: 0.4rem;
+}
+
+.authSubtitle {
+    font-size: 0.92rem;
+    color: #707070;
+    text-align: center;
+    margin-bottom: 2rem;
+    line-height: 1.5;
+}
+
+/* SOCIAL BUTTONS */
+.socialButtons {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    margin-bottom: 1.5rem;
+}
+
+.socialBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    padding: 0.8rem 1.25rem;
+    border-radius: 8px;
+    border: 1.5px solid #2E2E2E;
+    background: #1C1C1C;
+    color: #FFFFFF;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    cursor: pointer;
+    transition: all 0.2s;
+    width: 100%;
+}
+
+.socialBtn:hover {
+    border-color: #FFFFFF;
+    background: #242424;
+    transform: translateY(-1px);
+}
+
+.socialBtnFacebook:hover {
+    border-color: #1877F2;
+    background: rgba(24, 119, 242, 0.08);
+}
+
+/* DIVIDER */
+.authDivider {
+    text-align: center;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #5A5A5A;
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+.authDivider::before,
+.authDivider::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: calc(50% - 3rem);
+    height: 1px;
+    background: #2E2E2E;
+}
+
+.authDivider::before {
+    left: 0;
+}
+
+.authDivider::after {
+    right: 0;
+}
+
+/* FORM */
+.authForm {
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+}
+
+.authBtn {
+    width: 100%;
+    margin-top: 0.5rem;
+}
+
+/* MESSAGES */
+.errorMsg {
+    padding: 0.75rem 1rem;
+    background: rgba(217, 28, 42, 0.1);
+    border: 1px solid rgba(217, 28, 42, 0.35);
+    border-radius: 6px;
+    color: #F04050;
+    font-size: 0.88rem;
+    line-height: 1.5;
+}
+
+.successMsg {
+    padding: 0.75rem 1rem;
+    background: rgba(76, 175, 122, 0.1);
+    border: 1px solid rgba(76, 175, 122, 0.35);
+    border-radius: 6px;
+    color: #4CAF7A;
+    font-size: 0.88rem;
+    line-height: 1.5;
+}
+
+/* FOOTER */
+.authFooter {
+    text-align: center;
+    margin-top: 1.75rem;
+    font-size: 0.9rem;
+    color: #707070;
+}
+
+.authFooterLink {
+    color: #D91C2A;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.15s;
+}
+
+.authFooterLink:hover {
+    color: #F04050;
+    text-decoration: underline;
+}

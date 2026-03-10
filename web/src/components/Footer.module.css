@@ -1,0 +1,121 @@
+/* ===========================
+   FOOTER — Dark Mode
+   =========================== */
+
+.footer {
+    background: #0A0A0A;
+    border-top: 2px solid #D91C2A;
+    padding: 3.5rem 0 0;
+    margin-top: auto;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    margin-bottom: 3rem;
+}
+
+@media (min-width: 640px) {
+    .grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 900px) {
+    .grid {
+        grid-template-columns: 2fr 1fr 1fr;
+    }
+}
+
+/* BRAND */
+.brand {}
+
+.logoWrap {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.logoName {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 900;
+    font-size: 1.15rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #FFFFFF;
+    line-height: 1.1;
+}
+
+.logoCity {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 600;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: #D91C2A;
+    line-height: 1.1;
+}
+
+.desc {
+    font-size: 0.9rem;
+    color: #707070;
+    line-height: 1.65;
+    max-width: 300px;
+}
+
+/* COLUMNS */
+.col {}
+
+.colTitle {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 800;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: #5A5A5A;
+    margin-bottom: 1rem;
+}
+
+.links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.links a {
+    font-size: 0.9rem;
+    color: #B0B0B0;
+    text-decoration: none;
+    transition: color 0.15s, padding-left 0.15s;
+    display: inline-block;
+    font-family: 'Barlow', sans-serif;
+}
+
+.links a:hover {
+    color: #FFFFFF;
+    padding-left: 4px;
+}
+
+/* BOTTOM */
+.bottom {
+    border-top: 1px solid #1C1C1C;
+    padding: 1.25rem 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.bottom p {
+    font-size: 0.82rem;
+    color: #5A5A5A;
+    line-height: 1.4;
+}
+
+.credit {
+    color: #5A5A5A;
+}
