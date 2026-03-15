@@ -140,6 +140,16 @@ export default function Navbar() {
                                     </li>
                                 )
                             )}
+                            <li>
+                                <Link href="/estadisticas" className={`${styles.navLink} ${pathname === '/estadisticas' ? styles.active : ''}`}>
+                                    Estadísticas
+                                </Link>
+                            </li>
+                            <li>
+                                <Link href="/contacto" className={`${styles.navLink} ${pathname === '/contacto' ? styles.active : ''}`}>
+                                    Contacto
+                                </Link>
+                            </li>
                         </ul>
 
                         {/* Auth */}
@@ -204,6 +214,8 @@ export default function Navbar() {
                             <Link href="/voley" className={styles.mobileLink}>Vóley</Link>
                             <Link href="/patin" className={styles.mobileLink}>Patín</Link>
                             <Link href="/padel" className={styles.mobileLink}>Pádel</Link>
+                            <Link href="/estadisticas" className={styles.mobileLink}>Estadísticas</Link>
+                            <Link href="/contacto" className={styles.mobileLink}>Contacto</Link>
                             <div className={styles.mobileDivider} />
                             {profile ? (
                                 <>

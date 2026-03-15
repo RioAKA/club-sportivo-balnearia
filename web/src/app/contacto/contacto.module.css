@@ -1,0 +1,213 @@
+/* ══════════════════════════════════════════
+   CONTACTO PAGE
+   ══════════════════════════════════════════ */
+
+/* ── Hero ── */
+.hero {
+    background: linear-gradient(135deg, #0A0A0A 0%, #1C1C1C 60%, #2a0608 100%);
+    padding: 4rem 1.5rem 3.5rem;
+    text-align: center;
+    border-bottom: 3px solid var(--color-accent, #D91C2A);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 60% 40%, rgba(217, 28, 42, 0.12) 0%, transparent 65%);
+    pointer-events: none;
+}
+
+.heroContent {
+    position: relative;
+    z-index: 1;
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+.heroEyebrow {
+    display: inline-block;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-accent, #D91C2A);
+    margin-bottom: 0.6rem;
+}
+
+.heroTitle {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(2.4rem, 6vw, 3.8rem);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #fff;
+    margin: 0 0 0.8rem;
+    line-height: 1;
+}
+
+.heroSubtitle {
+    font-family: 'Barlow', sans-serif;
+    font-size: 1rem;
+    color: var(--text-secondary, #A0A0A0);
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* ── Main layout grid ── */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 2.5rem 0 4rem;
+}
+
+@media (min-width: 900px) {
+    .grid {
+        grid-template-columns: 300px 1fr;
+        gap: 2.5rem;
+        align-items: start;
+    }
+}
+
+/* ── Sidebar: info cards ── */
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.infoCard {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    background: var(--color-surface, #1C1C1C);
+    border: 1px solid var(--color-border, #2E2E2E);
+    border-radius: 12px;
+    padding: 1.2rem 1.4rem;
+    transition: border-color 0.2s ease;
+}
+
+.infoCard:hover {
+    border-color: var(--color-accent, #D91C2A);
+}
+
+.infoIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    background: rgba(217, 28, 42, 0.12);
+    color: var(--color-accent, #D91C2A);
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.infoLabel {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-secondary, #A0A0A0);
+    margin: 0 0 0.3rem;
+}
+
+.infoText {
+    font-family: 'Barlow', sans-serif;
+    font-size: 0.9rem;
+    color: var(--text-primary, #F0F0F0);
+    margin: 0 0 0.1rem;
+    line-height: 1.5;
+}
+
+.infoLink {
+    font-family: 'Barlow', sans-serif;
+    font-size: 0.85rem;
+    color: var(--color-accent, #D91C2A);
+    text-decoration: none;
+    word-break: break-word;
+    transition: opacity 0.2s;
+}
+
+.infoLink:hover {
+    opacity: 0.8;
+    text-decoration: underline;
+}
+
+/* ── Right column ── */
+.main {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* ── Section titles ── */
+.sectionTitle {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #fff;
+    margin: 0 0 1.2rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 2px solid var(--color-accent, #D91C2A);
+    display: inline-block;
+}
+
+/* ── Social grid ── */
+.socialSection {
+    background: var(--color-surface, #1C1C1C);
+    border: 1px solid var(--color-border, #2E2E2E);
+    border-radius: 14px;
+    padding: 1.6rem;
+}
+
+.socialGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.85rem;
+}
+
+@media (min-width: 600px) {
+    .socialGrid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.socialGrid > * {
+    justify-content: center;
+    width: 100%;
+}
+
+/* ── Contact form card ── */
+.formCard {
+    background: var(--color-surface, #1C1C1C);
+    border: 1px solid var(--color-border, #2E2E2E);
+    border-radius: 14px;
+    padding: 1.6rem;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.formRow {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0;
+}
+
+@media (min-width: 600px) {
+    .formRow {
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+    }
+}

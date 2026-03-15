@@ -110,3 +110,21 @@
     font-size: 4rem;
     margin-bottom: 1.25rem;
 }
+
+/* Instagram CTA section */
+.instagramSection {
+    background: #111111;
+    border-top: 1px solid #2E2E2E;
+    padding: 3rem 0;
+    text-align: center;
+}
+
+.instagramTitle {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 1.25rem;
+}

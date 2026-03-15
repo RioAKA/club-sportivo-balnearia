@@ -57,3 +57,32 @@ export async function getLatestNews(limit = 9): Promise<News[]> {
 
     return data ?? [];
 }
+
+/**
+ * Returns a single published news article with sport and author data.
+ */
+export async function getNewsById(id: string): Promise<News | null> {
+    const { data } = await supabase
+        .from('news')
+        .select('*, sport:sports(*), author:profiles(*)')
+        .eq('id', id)
+        .eq('published', true)
+        .single();
+
+    return data ?? null;
+}
+
+/**
+ * Returns recent published news excluding a given article (used for the sidebar).
+ */
+export async function getRecentNewsExcluding(excludeId: string, limit = 5) {
+    const { data } = await supabase
+        .from('news')
+        .select('id, title, created_at, sport:sports(name, slug)')
+        .eq('published', true)
+        .neq('id', excludeId)
+        .order('created_at', { ascending: false })
+        .limit(limit);
+
+    return data ?? [];
+}

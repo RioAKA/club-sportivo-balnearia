@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import NewsCard from '@/components/NewsCard';
 import FutbolTabs from '@/components/FutbolTabs';
+import SocialLink from '@/components/SocialLink';
 import { getNewsBySportSlug } from '@/lib/queries';
 import styles from '../sport.module.css';
 
@@ -50,6 +51,19 @@ export default async function FutbolPage() {
                             {allNews.map(n => <NewsCard key={n.id} news={n} />)}
                         </div>
                     )}
+                </div>
+            </section>
+            <section className={styles.instagramSection}>
+                <div className="container">
+                    <p className={styles.instagramTitle}>
+                        ¡Enterate de las últimas novedades! Seguinos en el Instagram de Fútbol
+                    </p>
+                    <SocialLink
+                        platform="instagram"
+                        url="https://www.instagram.com/clubsportivobalnearia"
+                        size="lg"
+                        showLabel
+                    />
                 </div>
             </section>
         </>

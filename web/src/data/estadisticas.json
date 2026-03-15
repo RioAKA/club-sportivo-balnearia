@@ -1,0 +1,85 @@
+{
+  "disciplinas": {
+    "futbol": {
+      "Primera": [
+        { "team_name": "Club Sportivo Balnearia", "matches_played": 10, "wins": 7, "draws": 2, "losses": 1, "goals_for": 22, "goals_against": 8, "gd": 14, "points": 23 },
+        { "team_name": "Atlético Morteros", "matches_played": 10, "wins": 6, "draws": 1, "losses": 3, "goals_for": 18, "goals_against": 12, "gd": 6, "points": 19 },
+        { "team_name": "Dep. Las Varas", "matches_played": 10, "wins": 4, "draws": 3, "losses": 3, "goals_for": 14, "goals_against": 13, "gd": 1, "points": 15 },
+        { "team_name": "San Martín Miramar", "matches_played": 10, "wins": 3, "draws": 3, "losses": 4, "goals_for": 11, "goals_against": 15, "gd": -4, "points": 12 },
+        { "team_name": "Racing Brinkmann", "matches_played": 10, "wins": 2, "draws": 2, "losses": 6, "goals_for": 9, "goals_against": 20, "gd": -11, "points": 8 },
+        { "team_name": "Unión Arroyito", "matches_played": 10, "wins": 1, "draws": 1, "losses": 8, "goals_for": 6, "goals_against": 25, "gd": -19, "points": 4 }
+      ],
+      "Reserva": [
+        { "team_name": "Club Sportivo Balnearia", "matches_played": 10, "wins": 5, "draws": 3, "losses": 2, "goals_for": 16, "goals_against": 10, "gd": 6, "points": 18 },
+        { "team_name": "Atlético Morteros", "matches_played": 10, "wins": 5, "draws": 2, "losses": 3, "goals_for": 15, "goals_against": 11, "gd": 4, "points": 17 },
+        { "team_name": "Dep. Las Varas", "matches_played": 10, "wins": 4, "draws": 2, "losses": 4, "goals_for": 12, "goals_against": 13, "gd": -1, "points": 14 },
+        { "team_name": "San Martín Miramar", "matches_played": 10, "wins": 3, "draws": 2, "losses": 5, "goals_for": 10, "goals_against": 15, "gd": -5, "points": 11 },
+        { "team_name": "Racing Brinkmann", "matches_played": 10, "wins": 2, "draws": 3, "losses": 5, "goals_for": 9, "goals_against": 16, "gd": -7, "points": 9 },
+        { "team_name": "Unión Arroyito", "matches_played": 10, "wins": 1, "draws": 2, "losses": 7, "goals_for": 7, "goals_against": 21, "gd": -14, "points": 5 }
+      ]
+    },
+    "futbol-femenino": {
+      "Primera": [
+        { "team_name": "CSB Femenino", "matches_played": 8, "wins": 6, "draws": 1, "losses": 1, "goals_for": 19, "goals_against": 7, "gd": 12, "points": 19 },
+        { "team_name": "Villa del Totoral", "matches_played": 8, "wins": 4, "draws": 2, "losses": 2, "goals_for": 14, "goals_against": 9, "gd": 5, "points": 14 },
+        { "team_name": "Dep. Quilino", "matches_played": 8, "wins": 2, "draws": 1, "losses": 5, "goals_for": 8, "goals_against": 15, "gd": -7, "points": 7 },
+        { "team_name": "Atl. Obispo Trejo", "matches_played": 8, "wins": 0, "draws": 2, "losses": 6, "goals_for": 5, "goals_against": 18, "gd": -13, "points": 2 }
+      ]
+    },
+    "futbol-inferiores": {
+      "Sub 18": [
+        { "team_name": "CSB Sub 18", "matches_played": 8, "wins": 5, "draws": 2, "losses": 1, "goals_for": 17, "goals_against": 8, "gd": 9, "points": 17 },
+        { "team_name": "Atl. Morteros B", "matches_played": 8, "wins": 4, "draws": 1, "losses": 3, "goals_for": 13, "goals_against": 11, "gd": 2, "points": 13 },
+        { "team_name": "Racing Brinkmann B", "matches_played": 8, "wins": 2, "draws": 2, "losses": 4, "goals_for": 9, "goals_against": 14, "gd": -5, "points": 8 },
+        { "team_name": "Dep. Las Varas B", "matches_played": 8, "wins": 1, "draws": 1, "losses": 6, "goals_for": 6, "goals_against": 19, "gd": -13, "points": 4 }
+      ],
+      "Sub 15": [
+        { "team_name": "CSB Sub 15", "matches_played": 8, "wins": 6, "draws": 0, "losses": 2, "goals_for": 20, "goals_against": 9, "gd": 11, "points": 18 },
+        { "team_name": "Villa del Totoral B", "matches_played": 8, "wins": 4, "draws": 1, "losses": 3, "goals_for": 14, "goals_against": 12, "gd": 2, "points": 13 },
+        { "team_name": "San Martín Miramar B", "matches_played": 8, "wins": 2, "draws": 2, "losses": 4, "goals_for": 8, "goals_against": 13, "gd": -5, "points": 8 },
+        { "team_name": "Unión Arroyito B", "matches_played": 8, "wins": 0, "draws": 1, "losses": 7, "goals_for": 4, "goals_against": 22, "gd": -18, "points": 1 }
+      ]
+    },
+    "basquet": {
+      "Primera": [
+        { "team_name": "CSB Básquet", "matches_played": 12, "wins": 9, "draws": 0, "losses": 3, "goals_for": 950, "goals_against": 810, "gd": 140, "points": 27 },
+        { "team_name": "Dep. Morteros Básquet", "matches_played": 12, "wins": 7, "draws": 0, "losses": 5, "goals_for": 880, "goals_against": 850, "gd": 30, "points": 21 },
+        { "team_name": "Belgrano Arroyito", "matches_played": 12, "wins": 4, "draws": 0, "losses": 8, "goals_for": 790, "goals_against": 900, "gd": -110, "points": 12 },
+        { "team_name": "Racing Brinkmann Básquet", "matches_played": 12, "wins": 2, "draws": 0, "losses": 10, "goals_for": 720, "goals_against": 980, "gd": -260, "points": 6 }
+      ]
+    },
+    "voley": {
+      "Primera": [
+        { "team_name": "CSB Vóley", "matches_played": 10, "wins": 8, "draws": 0, "losses": 2, "goals_for": 26, "goals_against": 12, "gd": 14, "points": 24 },
+        { "team_name": "Dep. Morteros Vóley", "matches_played": 10, "wins": 6, "draws": 0, "losses": 4, "goals_for": 21, "goals_against": 16, "gd": 5, "points": 18 },
+        { "team_name": "Racing Córdoba Vóley", "matches_played": 10, "wins": 3, "draws": 0, "losses": 7, "goals_for": 15, "goals_against": 22, "gd": -7, "points": 9 },
+        { "team_name": "Atl. Cruz Alta Vóley", "matches_played": 10, "wins": 1, "draws": 0, "losses": 9, "goals_for": 9, "goals_against": 28, "gd": -19, "points": 3 }
+      ]
+    },
+    "patin": {
+      "Primera": [
+        { "team_name": "CSB Patín", "matches_played": 10, "wins": 7, "draws": 1, "losses": 2, "goals_for": 52, "goals_against": 31, "gd": 21, "points": 22 },
+        { "team_name": "Dep. Cruz del Eje Patín", "matches_played": 10, "wins": 5, "draws": 2, "losses": 3, "goals_for": 44, "goals_against": 38, "gd": 6, "points": 17 },
+        { "team_name": "Atl. Jesús María Patín", "matches_played": 10, "wins": 3, "draws": 1, "losses": 6, "goals_for": 35, "goals_against": 47, "gd": -12, "points": 10 },
+        { "team_name": "Racing Deán Funes Patín", "matches_played": 10, "wins": 1, "draws": 2, "losses": 7, "goals_for": 28, "goals_against": 58, "gd": -30, "points": 5 }
+      ]
+    },
+    "padel": {
+      "Primera": [
+        { "team_name": "CSB Pádel", "matches_played": 10, "wins": 8, "draws": 0, "losses": 2, "goals_for": 160, "goals_against": 120, "gd": 40, "points": 24 },
+        { "team_name": "Dep. Obispo Trejo Pádel", "matches_played": 10, "wins": 6, "draws": 1, "losses": 3, "goals_for": 142, "goals_against": 128, "gd": 14, "points": 19 },
+        { "team_name": "Atl. Quilino Pádel", "matches_played": 10, "wins": 4, "draws": 0, "losses": 6, "goals_for": 130, "goals_against": 148, "gd": -18, "points": 12 },
+        { "team_name": "Racing Cruz Alta Pádel", "matches_played": 10, "wins": 2, "draws": 1, "losses": 7, "goals_for": 115, "goals_against": 165, "gd": -50, "points": 7 }
+      ]
+    }
+  },
+  "player_stats": [
+    { "nombre": "Rodrigo Herrera", "posicion": "Delantero", "goles": 8, "tarjetas_amarillas": 1, "tarjetas_rojas": 0 },
+    { "nombre": "Matías Córdoba", "posicion": "Mediocampista", "goles": 5, "tarjetas_amarillas": 3, "tarjetas_rojas": 0 },
+    { "nombre": "Lucas Roldán", "posicion": "Delantero", "goles": 4, "tarjetas_amarillas": 2, "tarjetas_rojas": 1 },
+    { "nombre": "Gonzalo Pereyra", "posicion": "Mediocampista", "goles": 3, "tarjetas_amarillas": 4, "tarjetas_rojas": 0 },
+    { "nombre": "Federico Álvarez", "posicion": "Defensor", "goles": 1, "tarjetas_amarillas": 5, "tarjetas_rojas": 0 },
+    { "nombre": "Sebastián Molina", "posicion": "Defensor", "goles": 1, "tarjetas_amarillas": 2, "tarjetas_rojas": 0 },
+    { "nombre": "Diego Torres", "posicion": "Arquero", "goles": 0, "tarjetas_amarillas": 1, "tarjetas_rojas": 0 }
+  ]
+}

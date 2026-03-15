@@ -44,3 +44,28 @@ export type Comment = {
   created_at: string;
   user?: Profile;
 };
+
+export type TeamStat = {
+  id: string;
+  position: number;
+  team_name: string;
+  matches_played: number;
+  wins: number;
+  draws: number;
+  losses: number;
+  goals_for: number;
+  goals_against: number;
+  created_at: string;
+};
+
+export type PlayerStat = {
+  id: string;
+  player_name: string;
+  position: string;
+  goals: number;
+  yellow_cards: number;
+  red_cards: number;
+  starter_matches: number;
+  sub_matches: number;
+  created_at: string;
+};

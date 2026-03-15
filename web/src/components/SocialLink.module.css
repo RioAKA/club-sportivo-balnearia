@@ -1,0 +1,96 @@
+/* ── Base link ── */
+.link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    border-radius: 12px;
+    font-family: 'Barlow', sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 0.22s cubic-bezier(0.4, 0, 0.2, 1),
+                box-shadow  0.22s cubic-bezier(0.4, 0, 0.2, 1),
+                filter      0.22s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+}
+
+.link:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.12);
+}
+
+.link:active {
+    transform: translateY(0);
+}
+
+.link:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+}
+
+/* ── Icon wrapper ── */
+.iconWrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* ── Label ── */
+.label {
+    line-height: 1;
+}
+
+/* ── Sizes ── */
+.sm {
+    padding: 0.4rem 0.7rem;
+    font-size: 0.8rem;
+    border-radius: 8px;
+}
+
+.md {
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
+}
+
+.lg {
+    padding: 0.85rem 1.4rem;
+    font-size: 1rem;
+    border-radius: 14px;
+}
+
+/* ── Platform brand colors ── */
+.whatsapp {
+    background-color: #25D366;
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(37, 211, 102, 0.30);
+}
+.whatsapp:hover {
+    box-shadow: 0 6px 20px rgba(37, 211, 102, 0.45);
+}
+
+.email {
+    background-color: var(--color-accent, #D91C2A);
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(217, 28, 42, 0.30);
+}
+.email:hover {
+    box-shadow: 0 6px 20px rgba(217, 28, 42, 0.45);
+}
+
+.facebook {
+    background-color: #1877F2;
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(24, 119, 242, 0.30);
+}
+.facebook:hover {
+    box-shadow: 0 6px 20px rgba(24, 119, 242, 0.45);
+}
+
+.instagram {
+    background: linear-gradient(135deg, #F58529 0%, #DD2A7B 50%, #8134AF 100%);
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(221, 42, 123, 0.30);
+}
+.instagram:hover {
+    box-shadow: 0 6px 20px rgba(221, 42, 123, 0.45);
+}

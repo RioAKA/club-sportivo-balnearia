@@ -21,7 +21,7 @@ export default function AdminPage() {
 
     // Form state
     const [form, setForm] = useState({
-        title: '', content: '', sport_id: '', published: false, image_url: '', video_url: ''
+        title: '', excerpt: '', content: '', sport_id: '', published: false, image_url: '', video_url: ''
     });
     const [imageFile, setImageFile] = useState<File | null>(null);
     const [imagePreview, setImagePreview] = useState('');
@@ -96,6 +96,7 @@ export default function AdminPage() {
         const selectedSport = form.sport_id ? sports.find(s => s.id === parseInt(form.sport_id)) : null;
         const payload = {
             title: form.title,
+            excerpt: form.excerpt || null,
             content: form.content,
             sport_id: form.sport_id ? parseInt(form.sport_id) : null,
             categoria: selectedSport?.slug ?? null,
@@ -126,7 +127,7 @@ export default function AdminPage() {
     };
 
     const resetForm = () => {
-        setForm({ title: '', content: '', sport_id: '', published: false, image_url: '', video_url: '' });
+        setForm({ title: '', excerpt: '', content: '', sport_id: '', published: false, image_url: '', video_url: '' });
         setImageFile(null);
         setImagePreview('');
         setEditNews(null);
@@ -136,6 +137,7 @@ export default function AdminPage() {
         setEditNews(news);
         setForm({
             title: news.title,
+            excerpt: news.excerpt ?? '',
             content: news.content ?? '',
             sport_id: news.sport_id?.toString() ?? '',
             published: news.published,
@@ -220,6 +222,14 @@ export default function AdminPage() {
                             <span style={{ fontSize: '0.9rem' }}>Publicado</span>
                         </label>
                     </div>
+                </div>
+
+                <div className="form-group">
+                    <label className="form-label" htmlFor="admin-excerpt">Resumen (opcional)</label>
+                    <textarea id="admin-excerpt" className="form-input" rows={2} value={form.excerpt}
+                        onChange={e => setForm(f => ({ ...f, excerpt: e.target.value }))}
+                        placeholder="Breve descripción que aparece en las tarjetas de noticias (máx. 200 caracteres)"
+                        maxLength={200} />
                 </div>
 
                 <div className="form-group">

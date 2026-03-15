@@ -1,0 +1,106 @@
+/* ===========================
+   LIGHTBOX OVERLAY
+   =========================== */
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.93);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+/* BOTÓN CERRAR */
+.closeBtn {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    font-size: 1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.15s, border-color 0.15s;
+    z-index: 1001;
+}
+
+.closeBtn:hover {
+    background: #D91C2A;
+    border-color: #D91C2A;
+}
+
+/* CONTENIDO CON ANIMACIÓN */
+.content {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: scaleIn 0.22s ease;
+    max-width: min(92vw, 1280px);
+    max-height: 90vh;
+}
+
+@keyframes scaleIn {
+    from { transform: scale(0.94); opacity: 0; }
+    to   { transform: scale(1);    opacity: 1; }
+}
+
+/* IMAGEN — next/image con fill requiere un padre con dimensiones y position: relative */
+.imageWrap {
+    position: relative;
+    width: min(92vw, 1280px);
+    height: min(85vh, 860px);
+}
+
+.image {
+    object-fit: contain;
+}
+
+/* IFRAME YOUTUBE */
+.iframe {
+    width: min(92vw, 1100px);
+    aspect-ratio: 16 / 9;
+    border: none;
+    display: block;
+    border-radius: 8px;
+}
+
+/* VIDEO DIRECTO */
+.video {
+    max-width: min(92vw, 1100px);
+    max-height: 85vh;
+    display: block;
+    border-radius: 8px;
+    background: #000;
+}
+
+/* RESPONSIVE — pantallas pequeñas */
+@media (max-width: 640px) {
+    .imageWrap {
+        width: 100vw;
+        height: 50vh;
+    }
+
+    .iframe {
+        width: 100vw;
+    }
+
+    .video {
+        max-width: 100vw;
+    }
+}

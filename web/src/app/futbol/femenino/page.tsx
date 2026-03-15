@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import NewsCard from '@/components/NewsCard';
 import FutbolTabs from '@/components/FutbolTabs';
+import SocialLink from '@/components/SocialLink';
 import { getNewsBySubcategory } from '@/lib/queries';
 import styles from '../../sport.module.css';
 
@@ -51,6 +52,19 @@ export default async function FemeninoPage() {
                     ) : (
                         <div className="grid-news">{news.map(n => <NewsCard key={n.id} news={n} />)}</div>
                     )}
+                </div>
+            </section>
+            <section className={styles.instagramSection}>
+                <div className="container">
+                    <p className={styles.instagramTitle}>
+                        ¡Enterate de las últimas novedades! Seguinos en el Instagram de Fútbol Femenino
+                    </p>
+                    <SocialLink
+                        platform="instagram"
+                        url="https://www.instagram.com/femeninocsb"
+                        size="lg"
+                        showLabel
+                    />
                 </div>
             </section>
         </>
