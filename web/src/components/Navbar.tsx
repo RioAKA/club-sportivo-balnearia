@@ -31,7 +31,7 @@ export default function Navbar() {
     const [userMenuOpen, setUserMenuOpen] = useState(false);
     const pathname = usePathname();
     const router = useRouter();
-    const userMenuRef = useRef<HTMLDivElement>(null);
+    const userMenuRef = useRef<HTMLLIElement>(null);
     const futbolRef = useRef<HTMLLIElement>(null);
 
     useEffect(() => {
