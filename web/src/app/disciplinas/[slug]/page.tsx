@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
 import { getDisciplineStats } from '@/lib/getStats';
 import StatsTable from '@/components/StatsTable/StatsTable';
 import styles from './disciplinas.module.css';
@@ -66,6 +67,8 @@ export default async function DisciplinasPage({ params }: Props) {
 
     const config = DISCIPLINE_CONFIG[slug];
     const categoryStats = getDisciplineStats(slug);
+
+    if (!categoryStats && !config) notFound();
 
     const name = config?.name ?? slug;
     const icon = config?.icon ?? '📊';

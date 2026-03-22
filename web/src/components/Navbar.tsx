@@ -32,7 +32,7 @@ export default function Navbar() {
     const pathname = usePathname();
     const router = useRouter();
     const userMenuRef = useRef<HTMLDivElement>(null);
-    const futbolRef = useRef<HTMLDivElement>(null);
+    const futbolRef = useRef<HTMLLIElement>(null);
 
     useEffect(() => {
         const fetchProfile = async () => {
