@@ -138,6 +138,13 @@ Defined in `web/supabase-setup.sql`. Key tables:
 ### Image Configuration
 Next.js is configured to allow remote images from `*.supabase.co`, `*.supabase.in`, `lh3.googleusercontent.com` (Google), and `graph.facebook.com` (Meta avatars).
 
+## Deployment (Vercel)
+
+- `vercel.json` exists at the **repo root** (not inside `web/`)
+- The Next.js app lives in `web/` — Vercel's **Root Directory** must be set to `web` in the dashboard (Settings → General → Root Directory)
+- Current `vercel.json` sets `buildCommand: "next build"`, `installCommand: "npm install"`, `framework: "nextjs"`, `outputDirectory: ".next"`
+- Do **not** add `"rootDirectory"` to `vercel.json` — it is configured via the Vercel dashboard instead
+
 ### Known Gaps (not yet implemented)
 - No password recovery (forgot password flow)
 - No comment moderation in admin panel
