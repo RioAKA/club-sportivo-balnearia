@@ -108,6 +108,11 @@ export default function LoginPage() {
               autoComplete="current-password"
             />
           </div>
+          <div style={{ textAlign: 'right', marginBottom: '1rem' }}>
+            <Link href="/auth/forgot-password" style={{ fontSize: '0.875rem', color: 'var(--primary-color)', textDecoration: 'none' }}>
+              ¿Olvidaste tu contraseña?
+            </Link>
+          </div>
           <button
             type="submit"
             id="btn-login-submit"
